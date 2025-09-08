@@ -34,8 +34,7 @@
 
 ---
 
-============================= 📝 Setup Instructions =============================
-
+## 📝Setup Instructions
 
 1. Clone the repository:
    git clone https://github.com/mookto/Mobile-Application-With-TestNG-including-Extent-Report.git
@@ -54,8 +53,10 @@
    - deviceName & udid
    - platformVersion
    - appPackage & appActivity
+  
+---
 
-============================= ▶️ Running Tests =============================
+## ▶️ Running Tests
 
 - Run all tests via Gradle:
    gradle clean test
@@ -64,21 +65,21 @@
    gradle test -DtestngSuiteFile=testng.xml
 
 - Run individual tests from IDE (IntelliJ/Eclipse)
-
-============================= 📊 Reports & Screenshots =============================
+---
+## 📊 Reports & Screenshots =============================
 
 - ExtentReports generate detailed HTML reports including logs, screenshots, and pass/fail status.
 - Screenshots stored in: src/test/resources/screenshots/
 - Failed tests automatically capture screenshots in Base64 format for embedding in reports.
-
-============================= 🤝 Contributing =============================
+---
+## 🤝 Contributing =============================
 
 - Fork the repository
 - Create a feature/bugfix branch
 - Commit your changes with descriptive messages
 - Submit a Pull Request for review
-
-============================= 📄 License =============================
+---
+## 📄 License =============================
 
 This project is licensed under the MIT License – see the LICENSE file for details.
 
