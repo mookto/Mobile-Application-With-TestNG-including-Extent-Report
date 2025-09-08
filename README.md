@@ -34,56 +34,56 @@
 
 ---
 
-## ⚙️ Setup Instructions
-
-1. **Clone the repository**:
-
-```bash
-git clone https://github.com/mookto/Mobile-Application-With-TestNG-including-Extent-Report.git
-
-2. **Install dependencies and build the project**:
-gradle clean build
-3. ***Start Appium Server:***
-Recommended: Appium 2.x
-Default URL: http://127.0.0.1:4723/
-
-🏃 Running Tests
-
-Run all tests via Gradle:
-
-**gradle clean test
+============================= 📝 Setup Instructions =============================
 
 
-Run a specific TestNG suite:
+1. Clone the repository:
+   git clone https://github.com/mookto/Mobile-Application-With-TestNG-including-Extent-Report.git
 
-**gradle test -DtestngSuiteFile=testng.xml
+2. Install dependencies and build the project:
+   gradle clean build
 
-Run individual tests from IDE (IntelliJ/Eclipse)
+3. Start Appium Server:
+   - Recommended: Appium 2.x
+   - Default URL: http://127.0.0.1:4723/
 
-📊 Reports & Screenshots
+4. Connect your device:
+   adb devices
 
-ExtentReports generate detailed HTML reports including logs, screenshots, and pass/fail status
+5. Update device and app capabilities in Setup.java:
+   - deviceName & udid
+   - platformVersion
+   - appPackage & appActivity
 
-Screenshots stored in:
+============================= ▶️ Running Tests =============================
 
-src/test/resources/screenshots/
+- Run all tests via Gradle:
+   gradle clean test
 
-Failed tests automatically capture screenshots in Base64 format for embedding in reports
+- Run a specific TestNG suite:
+   gradle test -DtestngSuiteFile=testng.xml
 
-🤝 Contributing
+- Run individual tests from IDE (IntelliJ/Eclipse)
 
-Fork the repository
+============================= 📊 Reports & Screenshots =============================
 
-Create a feature/bugfix branch
+- ExtentReports generate detailed HTML reports including logs, screenshots, and pass/fail status.
+- Screenshots stored in: src/test/resources/screenshots/
+- Failed tests automatically capture screenshots in Base64 format for embedding in reports.
 
-Commit your changes with descriptive messages
+============================= 🤝 Contributing =============================
 
-Submit a Pull Request for review
+- Fork the repository
+- Create a feature/bugfix branch
+- Commit your changes with descriptive messages
+- Submit a Pull Request for review
 
-📄 License
+============================= 📄 License =============================
 
-This project is licensed under the MIT License – see the LICENSE
- file for details.
+This project is licensed under the MIT License – see the LICENSE file for details.
 
 Author: Md. Mahedi Hasan
 Project Status: Active & Maintained
+
+
+
